@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>待て、英語だ｜毎日1つ、変な文が届く英語学習アプリ</title>
-<meta name="description" content="毎日1つ、変な日本語の文が通知で届く iPhone の英語学習アプリ。開くと、英文・単語の意味・覚える表現が分かります。">
+<title>待て、英語だ｜変な文だから、覚えられる。毎日1つ届く英語学習アプリ</title>
+<meta name="description" content="変な文だから、覚えられる。毎日1つ、変で面白い日本語の文が通知で届く iPhone の英語学習アプリ。開くと、英文・単語の意味・覚える表現が分かります。">
 <link rel="canonical" href="https://mogloostudio.github.io/mate.html">
 <link rel="icon" href="mate-icon.png">
-<meta property="og:title" content="待て、英語だ｜毎日1つ、変な文が届く英語学習アプリ">
-<meta property="og:description" content="毎日1つ、変な日本語の文が通知で届く iPhone の英語学習アプリ。開くと、英文・単語の意味・覚える表現が分かります。">
+<meta property="og:title" content="待て、英語だ｜変な文だから、覚えられる。毎日1つ届く英語学習アプリ">
+<meta property="og:description" content="変な文だから、覚えられる。毎日1つ、変で面白い日本語の文が通知で届く iPhone の英語学習アプリ。開くと、英文・単語の意味・覚える表現が分かります。">
 <meta property="og:image" content="https://mogloostudio.github.io/mate-icon.png">
 <style>
   :root { color-scheme: light dark; --bg: #e6ebf0; --paper: #fbfcfd; --ink: #17223b; --sub: #56617a; --rule: #7d8aa3; --line: #c9d2dd; --red: #c0301e; }
@@ -30,27 +30,67 @@
   .en { font-size: 18px; margin: 0 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
   .no { float: right; color: var(--red); border: 3px double var(--red); padding: 0 8px; font-size: 13px; font-weight: 700; transform: rotate(-3deg); }
   footer { color: var(--sub); font-size: 13px; text-align: center; margin-top: 32px; }
+
+  .in { max-width: 640px; margin: 0 auto; padding: 0 24px; position: relative; }
+  .hero h1, .in h2, .big { font-family: "Hiragino Mincho ProN", "Noto Serif JP", "Yu Mincho", serif; font-weight: 900; }
+  .in h2 { font-size: clamp(28px, 9.6vw, 48px); line-height: 1.35; margin: 0; white-space: nowrap; }
+  .big { font-size: clamp(27px, 8vw, 38px); line-height: 1.15; margin: 0 0 8px; }
+  .hero { background: #f08a5d; color: #17223b; overflow: hidden; }
+  .hero .in { padding-top: 28px; }
+  .hero .in::before { content: ""; position: absolute; left: -26px; top: 210px; width: 224px; height: 224px; border-radius: 50%; background: #ffe682; }
+  .name { position: absolute; left: 24px; top: 28px; font-size: 14px; line-height: 1.5; }
+  .name img { display: block; width: 64px; height: 64px; border-radius: 14px; margin-bottom: 8px; }
+  .name strong { font-size: 18px; }
+  .hero h1 { position: relative; z-index: 1; writing-mode: vertical-rl; margin: 0 0 0 auto; font-size: clamp(50px, 16vw, 72px); line-height: 1.25; height: 7.1em; }
+  .hero h1 span { display: block; white-space: nowrap; }
+  .scene { position: relative; max-width: 440px; margin: max(-150px, -36vw) auto 0; }
+  .crab { display: block; width: calc(100% + 48px); margin: 0 -24px; overflow: visible; }
+  .say { position: absolute; left: -24px; right: -24px; bottom: 16px; text-align: center; color: #fff; font-weight: 700; }
+  .plain { background: #eceff3 repeating-linear-gradient(#0000 0 41px, #cfd7e1 41px 42px); color: #17223b; padding: 44px 0 36px; }
+  .fade { margin-top: 24px; color: #6d7a8f; -webkit-mask: linear-gradient(90deg, #000 10%, #0003 260px); mask: linear-gradient(90deg, #000 10%, #0003 260px); }
+  .fade p { margin: 0; } .fade p:first-child { font: 500 32px/1.3 Georgia, serif; }
+  .duck { background: #5fb0b7; color: #17223b; padding-top: 36px; overflow: hidden; }
+  .ducks { display: block; width: calc(100% + 48px); margin: 12px -24px 0; overflow: visible; }
+  .night { background: #17223b; color: #fff; padding: 24px 0 28px; }
+  .use { background: #fbfcfd; color: #17223b; padding-top: 44px; }
+  .use ul { list-style: none; margin: 28px auto 0; padding: 0; max-width: 960px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+  .use li { display: flex; align-items: center; min-height: 160px; overflow: hidden; }
+  .use li svg { width: 40%; max-width: 170px; height: 100%; min-height: 160px; flex: none; }
+  .use li div { padding: 16px; min-width: 0; } .use li p { margin: 0; line-height: 1.6; } .use .from { font-size: 14px; word-break: auto-phrase; text-wrap: balance; }
+  ol { margin: 0 0 8px; padding-left: 1.4em; }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "待て、英語だ", "operatingSystem": "iOS", "applicationCategory": "EducationalApplication", "inLanguage": "ja", "url": "https://mogloostudio.github.io/mate.html", "image": "https://mogloostudio.github.io/mate-icon.png", "description": "毎日1つ、変な日本語の文が通知で届く iPhone の英語学習アプリ。アプリを開くと、その文の英訳、単語の意味、覚えておきたい英語の表現が分かります。", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "author": {"@type": "Organization", "name": "mogloo"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "待て、英語だ", "operatingSystem": "iOS", "applicationCategory": "EducationalApplication", "inLanguage": "ja", "url": "https://mogloostudio.github.io/mate.html", "image": "https://mogloostudio.github.io/mate-icon.png", "description": "変な文だから、覚えられる。毎日1つ、変で面白い日本語の文が通知で届く iPhone の英語学習アプリ。開くと、英文・単語の意味・覚える表現が分かります。", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "author": {"@type": "Organization", "name": "mogloo"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "無料で使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。毎日1つの怪文、英文と単語の意味、発音、クイズ、カレンダー、ウィジェットを無料で使えます。無料で使うあいだは広告が出ます。"}}, {"@type": "Question", "name": "通知が届きません。", "acceptedAnswer": {"@type": "Answer", "text": "アプリの「設定」で「毎日の通知」がオンになっているか確かめてください。オンなのに届かないときは、iPhone の「設定」→「通知」→「待て、英語だ」で、通知が許可されているか確かめてください。通知は先の分をまとめて予約するしくみなので、長いあいだアプリを開かないと止まります。ときどきアプリを開いてください。"}}, {"@type": "Question", "name": "通知の時刻や音は変えられますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。アプリの「設定」で、届く時刻と通知音を選べます。"}}, {"@type": "Question", "name": "発音の音声が聞こえません。", "acceptedAnswer": {"@type": "Answer", "text": "iPhone の音量を上げて、もう一度「文を聞く」を押してください。音声は、iPhone に入っている英語の声で読み上げます。"}}, {"@type": "Question", "name": "広告を消せますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。「設定」の「広告を消す」を一度買うと、ずっと広告が出なくなります。サブスクリプション「待て、まだある」に入っているあいだも、広告は出ません。"}}, {"@type": "Question", "name": "「待て、まだある」とは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "1か月ごとに自動で更新されるサブスクリプションです。無料では届かない怪文が届き、好きなテーマと、1日に届く数（3つまで）を選べます。広告も出ません。値段は、アプリの中の画面に表示します。"}}, {"@type": "Question", "name": "サブスクリプションをやめるには？", "acceptedAnswer": {"@type": "Answer", "text": "iPhone の「設定」→ 自分の名前 →「サブスクリプション」→「待て、英語だ」から手続きできます。次の更新の24時間前までにお願いします。アプリを削除しただけでは、やめたことになりません。やめたあとも、集めた怪文は残ります。"}}, {"@type": "Question", "name": "機種変更をしたら、購入はどうなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "同じ Apple アカウントを使っていれば、「設定」の「購入を復元」で元にもどせます。"}}, {"@type": "Question", "name": "Android でも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "今は iPhone だけです。"}}]}</script>
 </head>
 <body>
+<div class="hero"><div class="in">
+  <div class="name"><img src="mate-icon.png" alt="待て、英語だのアイコン"><p><strong>待て、英語だ</strong><br>毎日1つ届く<br>英語アプリ</p></div>
+  <h1><span>変な文だから、</span><span>覚えられる。</span></h1>
+  <div class="scene"><svg class="crab" viewBox="0 380 393 440" aria-hidden="true"><path d="M-2000 852V700h1700V610h90v60h80V560h70v90h60V560h52v-58h62v96h66v-150h70v132h58v-70h85v90h60v-80h80v130h90v-60h70v120h1700v152z" fill="#b83b5e"/><g fill="#e23b2e" stroke="#e23b2e" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"><path fill="none" d="M48 690C6 620 20 560 66 510M352 690C392 660 384 640 350 612M142 640v-74M246 640v-74"/><ellipse cx="196" cy="772" rx="196" ry="138"/><g transform="translate(76 470) rotate(8)"><path stroke-width="4" d="M-14 34C-52 10-54-44-26-78L-4-34 30-84C52-42 44 14 10 36z"/></g><g transform="translate(338 590) rotate(-14) scale(.8)"><path stroke-width="4" d="M-14 34C-52 10-54-44-26-78L-4-34 30-84C52-42 44 14 10 36z"/></g></g><g fill="#fff"><circle cx="142" cy="552" r="27"/><circle cx="246" cy="552" r="27"/></g><g fill="#17223b"><circle cx="146" cy="552" r="11"/><circle cx="250" cy="552" r="11"/></g></svg><div class="say"><p class="big" lang="en">Calm down. It’s<br>just a giant crab.</p><p>落ち着け。ただの巨大なカニだ。</p></div></div>
+</div></div>
+<div class="plain"><div class="in"><h2>ふつうの例文は、<br>忘れる。</h2><div class="fade"><p lang="en">This is a pen.</p><p>これはペンです。</p></div></div></div>
+<div class="duck"><div class="in"><h2>アヒルの大群は、<br>忘れない。</h2><svg class="ducks" viewBox="0 135 393 270" aria-hidden="true"><g transform="translate(30 190) scale(0.62)"><path d="M-82 190C-92 70-58 62-46 20C-60-70 60-70 46 20C58 62 92 70 82 190z" fill="#b9dfe0"/><g fill="#17223b"><circle cx="-18" cy="-20" r="7.5"/><circle cx="30" cy="-20" r="7.5"/></g><path d="M-30 6C-26-16 26-16 30 6C34 24-34 24-30 6z" fill="#f0862d"/><path d="M-25 9Q0 17 25 9" fill="none" stroke="#a84a12" stroke-width="3.5" stroke-linecap="round"/></g><g transform="translate(108 178) scale(0.62)"><path d="M-82 190C-92 70-58 62-46 20C-60-70 60-70 46 20C58 62 92 70 82 190z" fill="#b9dfe0"/><g fill="#17223b"><circle cx="-21" cy="-20" r="7.5"/><circle cx="27" cy="-20" r="7.5"/></g><path d="M-30 6C-26-16 26-16 30 6C34 24-34 24-30 6z" fill="#f0862d"/><path d="M-25 9Q0 17 25 9" fill="none" stroke="#a84a12" stroke-width="3.5" stroke-linecap="round"/></g><g transform="translate(196 172) scale(0.62)"><path d="M-82 190C-92 70-58 62-46 20C-60-70 60-70 46 20C58 62 92 70 82 190z" fill="#b9dfe0"/><g fill="#17223b"><circle cx="-24" cy="-20" r="7.5"/><circle cx="24" cy="-20" r="7.5"/></g><path d="M-30 6C-26-16 26-16 30 6C34 24-34 24-30 6z" fill="#f0862d"/><path d="M-25 9Q0 17 25 9" fill="none" stroke="#a84a12" stroke-width="3.5" stroke-linecap="round"/></g><g transform="translate(284 178) scale(0.62)"><path d="M-82 190C-92 70-58 62-46 20C-60-70 60-70 46 20C58 62 92 70 82 190z" fill="#b9dfe0"/><g fill="#17223b"><circle cx="-27" cy="-20" r="7.5"/><circle cx="21" cy="-20" r="7.5"/></g><path d="M-30 6C-26-16 26-16 30 6C34 24-34 24-30 6z" fill="#f0862d"/><path d="M-25 9Q0 17 25 9" fill="none" stroke="#a84a12" stroke-width="3.5" stroke-linecap="round"/></g><g transform="translate(362 190) scale(0.62)"><path d="M-82 190C-92 70-58 62-46 20C-60-70 60-70 46 20C58 62 92 70 82 190z" fill="#b9dfe0"/><g fill="#17223b"><circle cx="-30" cy="-20" r="7.5"/><circle cx="18" cy="-20" r="7.5"/></g><path d="M-30 6C-26-16 26-16 30 6C34 24-34 24-30 6z" fill="#f0862d"/><path d="M-25 9Q0 17 25 9" fill="none" stroke="#a84a12" stroke-width="3.5" stroke-linecap="round"/></g><g transform="translate(-4 262) scale(0.92)"><path d="M-82 190C-92 70-58 62-46 20C-60-70 60-70 46 20C58 62 92 70 82 190z" fill="#e0f1f0"/><g fill="#17223b"><circle cx="-14" cy="-20" r="7.5"/><circle cx="34" cy="-20" r="7.5"/></g><path d="M-30 6C-26-16 26-16 30 6C34 24-34 24-30 6z" fill="#f0862d"/><path d="M-25 9Q0 17 25 9" fill="none" stroke="#a84a12" stroke-width="3.5" stroke-linecap="round"/></g><g transform="translate(92 250) scale(0.92)"><path d="M-82 190C-92 70-58 62-46 20C-60-70 60-70 46 20C58 62 92 70 82 190z" fill="#e0f1f0"/><g fill="#17223b"><circle cx="-18" cy="-20" r="7.5"/><circle cx="30" cy="-20" r="7.5"/></g><path d="M-30 6C-26-16 26-16 30 6C34 24-34 24-30 6z" fill="#f0862d"/><path d="M-25 9Q0 17 25 9" fill="none" stroke="#a84a12" stroke-width="3.5" stroke-linecap="round"/></g><g transform="translate(300 250) scale(0.92)"><path d="M-82 190C-92 70-58 62-46 20C-60-70 60-70 46 20C58 62 92 70 82 190z" fill="#e0f1f0"/><g fill="#17223b"><circle cx="-30" cy="-20" r="7.5"/><circle cx="18" cy="-20" r="7.5"/></g><path d="M-30 6C-26-16 26-16 30 6C34 24-34 24-30 6z" fill="#f0862d"/><path d="M-25 9Q0 17 25 9" fill="none" stroke="#a84a12" stroke-width="3.5" stroke-linecap="round"/></g><g transform="translate(396 262) scale(0.92)"><path d="M-82 190C-92 70-58 62-46 20C-60-70 60-70 46 20C58 62 92 70 82 190z" fill="#e0f1f0"/><g fill="#17223b"><circle cx="-34" cy="-20" r="7.5"/><circle cx="14" cy="-20" r="7.5"/></g><path d="M-30 6C-26-16 26-16 30 6C34 24-34 24-30 6z" fill="#f0862d"/><path d="M-25 9Q0 17 25 9" fill="none" stroke="#a84a12" stroke-width="3.5" stroke-linecap="round"/></g><g transform="translate(196 300) scale(1.35)"><path d="M-82 190C-92 70-58 62-46 20C-60-70 60-70 46 20C58 62 92 70 82 190z" fill="#fff"/><g fill="#17223b"><circle cx="-24" cy="-20" r="7.5"/><circle cx="24" cy="-20" r="7.5"/></g><path d="M-30 6C-26-16 26-16 30 6C34 24-34 24-30 6z" fill="#f0862d"/><path d="M-25 9Q0 17 25 9" fill="none" stroke="#a84a12" stroke-width="3.5" stroke-linecap="round"/></g></svg></div></div>
+<div class="night"><div class="in"><p class="big" lang="en">We’re surrounded.<br>They’re all ducks.</p><p>我々は囲まれた。全員、アヒルだ。</p></div></div>
+<div class="use"><div class="in"><h2>変なのは、文だけ。<br>英語は、使える。</h2></div><ul>
+<li style="background:#f08a5d;color:#17223b"><svg viewBox="70 110 230 242" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="400" height="430" fill="#f08a5d"/><path d="M0 300h400v130H0z" fill="#b83b5e"/><path d="M0 285h400v16H0z" fill="#6a2c70"/><path d="M85 285c0-70 25-85 32-128 5-34 66-34 72 2 5 38 75 58 100 122l-60-8-26 12z" fill="#5b6280"/><path d="M118 190c20 14 50 14 72 0l4 26c-24 14-56 14-80 0z" fill="#4f9a86"/><circle cx="152" cy="160" r="13" fill="#f08a3c"/><circle cx="152" cy="160" r="6" fill="#1b1730"/><path d="M118 165l-32 12 34 10z" fill="#f0c9a0"/></svg><div><p class="big" lang="en">look back</p><p><strong>振り返る</strong></p><p class="from">振り返るな。<br>ハトがこちらを見ている。</p></div></li>
+<li style="background:#1d4053;color:#fff"><svg viewBox="40 60 220 232" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="400" height="430" fill="#1d4053"/><path d="M150 196L400 90v230z" fill="#ffe682" opacity=".85"/><path d="M0 296h400v60H0z" fill="#122b39" /><path d="M300 296c0-30 12-34 12-54l46 0c0 26-4 34 4 54z" fill="#122b39" opacity=".35"/><path d="M62 90h88v110c0 22 44 26 52 56 6 26-14 40-40 40H108c-40 0-52-24-50-56z" fill="#f7f3ea" /><path d="M62 90h88v24H62z" fill="#e23b2e" /><path d="M62 126h88v14H62zM61 152h89v14H61z" fill="#5fb0b7" /><path d="M176 294c-2-24 8-34 22-44 14 20 4 44-22 44z" fill="#e23b2e" /><path d="M58 246c18 0 34 14 36 48-26-4-38-22-36-48z" fill="#5fb0b7" /><circle cx="92" cy="190" r="13" fill="#fff"/><circle cx="124" cy="190" r="13" fill="#fff"/><circle cx="97" cy="191" r="6" fill="#17223b"/><circle cx="129" cy="191" r="6" fill="#17223b"/><path d="M100 216c6-6 14-6 20 0" fill="none" stroke="#17223b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M140 220c14 2 16-10 18-18" fill="none" stroke="#f7f3ea" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><g transform="rotate(-20 165 194)"><rect x="142" y="186" width="34" height="16" rx="4" fill="#5b6280"/><path d="M174 180h16v28h-16z" fill="#aab6ca"/></g></svg><div><p class="big" lang="en">look for</p><p><strong>〜を探す</strong></p><p class="from">この靴下は、もう一方を探している。</p></div></li>
+<li style="background:#333f6e;color:#fff"><svg viewBox="130 80 190 200" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="400" height="430" fill="#33406f"/><circle cx="318" cy="116" r="34" fill="#ffe682"/><path d="M0 262c60-18 120-6 200-10s140-12 200 4v110H0z" fill="#4b2f2b" /><g transform="translate(96 232) rotate(-8) scale(1.05)"><path d="M-50 6c-6-36 18-54 48-52 34 2 54 22 50 54-4 32-24 42-52 40-30-2-42-16-46-42z" fill="#d9a35c" /><path d="M-46 14c4 26 20 34 42 34 28 2 46-10 50-34-8 16-26 22-48 20-22 0-36-6-44-20z" fill="#b97f3e" /><path d="M-6-44c-4-14-16-14-18-24M-2-44c4-12 14-10 18-22" fill="none" stroke="#8fce8a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-18" cy="-4" r="13" fill="#fff"/><circle cx="18" cy="-4" r="13" fill="#fff"/><circle cx="-18" cy="-2" r="5" fill="#e23b2e"/><circle cx="18" cy="-2" r="5" fill="#e23b2e"/><circle cx="-32" cy="20" r="3" fill="#8a5a2b"/><circle cx="30" cy="22" r="3" fill="#8a5a2b"/><path d="M-10 24h20" fill="none" stroke="#5a341b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(206 206) rotate(4) scale(1.35)"><path d="M-50 6c-6-36 18-54 48-52 34 2 54 22 50 54-4 32-24 42-52 40-30-2-42-16-46-42z" fill="#d9a35c" /><path d="M-46 14c4 26 20 34 42 34 28 2 46-10 50-34-8 16-26 22-48 20-22 0-36-6-44-20z" fill="#b97f3e" /><path d="M-6-44c-4-14-16-14-18-24M-2-44c4-12 14-10 18-22" fill="none" stroke="#8fce8a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-18" cy="-4" r="13" fill="#fff"/><circle cx="18" cy="-4" r="13" fill="#fff"/><circle cx="-18" cy="-2" r="5" fill="#e23b2e"/><circle cx="18" cy="-2" r="5" fill="#e23b2e"/><circle cx="-32" cy="20" r="3" fill="#8a5a2b"/><circle cx="30" cy="22" r="3" fill="#8a5a2b"/><path d="M-10 24h20" fill="none" stroke="#5a341b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(318 240) rotate(10) scale(1)"><path d="M-50 6c-6-36 18-54 48-52 34 2 54 22 50 54-4 32-24 42-52 40-30-2-42-16-46-42z" fill="#d9a35c" /><path d="M-46 14c4 26 20 34 42 34 28 2 46-10 50-34-8 16-26 22-48 20-22 0-36-6-44-20z" fill="#b97f3e" /><path d="M-6-44c-4-14-16-14-18-24M-2-44c4-12 14-10 18-22" fill="none" stroke="#8fce8a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-18" cy="-4" r="13" fill="#fff"/><circle cx="18" cy="-4" r="13" fill="#fff"/><circle cx="-18" cy="-2" r="5" fill="#e23b2e"/><circle cx="18" cy="-2" r="5" fill="#e23b2e"/><circle cx="-32" cy="20" r="3" fill="#8a5a2b"/><circle cx="30" cy="22" r="3" fill="#8a5a2b"/><path d="M-10 24h20" fill="none" stroke="#5a341b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M0 300c80-14 120 6 200-2s140-4 200 4v60H0z" fill="#38211f" /></svg><div><p class="big" lang="en">too late</p><p><strong>もう遅い</strong></p><p class="from">もう遅い。<br>じゃがいもが目覚めてしまった。</p></div></li>
+<li style="background:#ffe14d;color:#17223b"><svg viewBox="86 60 200 211" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="400" height="430" fill="#5fb0b7"/><rect width="400" height="300" y="130" fill="#2f6f7e"/><rect y="350" width="400" height="80" fill="#1d4053"/><path d="M190 118 L60 350 H215Z" fill="#ffe682" opacity=".75"/><rect x="95" y="70" width="130" height="285" rx="10" fill="#eef4f4"/><path d="M95 165h130" stroke="#1d4053" stroke-width="5"/><path d="M112 95v45M112 190v70" stroke="#1d4053" stroke-width="8" stroke-linecap="round"/><path d="M225 172l34 14v156l-34 13z" fill="#ffe682"/><circle cx="240" cy="235" r="5" fill="#1d4053"/><circle cx="251" cy="236" r="5" fill="#1d4053"/></svg><div><p class="big" lang="en">hide</p><p><strong>〜を隠す</strong></p><p class="from">冷蔵庫が何かを隠している。</p></div></li>
+</ul></div>
 <main>
-  <header>
-    <img src="mate-icon.png" alt="待て、英語だのアイコン">
-    <div><h1>待て、英語だ</h1><p>毎日1つ、変な文が届く英語学習アプリ</p></div>
-  </header>
-  <section>
-    <span class="no">第2号</span>
-    <p class="small">本日の怪文</p>
-    <p class="ja">冷蔵庫が何かを隠している。</p>
-    <p class="en" lang="en">The fridge is hiding something.</p>
-    <p class="small">通知で届くのは、日本語だけです。英語は、アプリを開くと見られます。</p>
-  </section>
   <section>
     <h2>どんなアプリですか</h2>
-    <p>「待て、英語だ」は、毎日1つ、気になって開いてしまう変な日本語の文が通知で届く、iPhone の英語学習アプリです。アプリを開くと、その文の英訳、単語の意味、覚えておきたい英語の表現が分かります。</p>
-    <p>1日1文なので、英語の勉強が続かなかった人でも、少しずつ続けられます。</p>
+    <p>「待て、英語だ」は、変で面白い文といっしょに英語を覚える、iPhone の英語学習アプリです。ふつうの例文では覚えられなかった人のために作りました。</p>
+    <p>カニを思い出すと、英語も出てくる。そんな覚え方です。</p>
+  </section>
+  <section>
+    <h2>覚えるまでの流れ</h2>
+    <ol>
+      <li>毎日1つ、変な日本語の文が通知で届く</li>
+      <li>「英語で何て言うの？」と気になって開く</li>
+      <li>英文、単語の意味、覚えたい表現が分かる</li>
+      <li>忘れたころに「思い出しクイズ」で思い出す</li>
+    </ol>
   </section>
   <section>
     <h2>できること</h2>
